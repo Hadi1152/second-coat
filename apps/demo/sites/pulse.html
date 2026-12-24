@@ -1,0 +1,63 @@
+<style>
+@scope (.pulse){
+:scope{background:var(--ground);color:var(--ink);font:400 15px/1.6 "Instrument Sans",system-ui,sans-serif;container-type:inline-size}
+.shell{display:grid;grid-template-columns:208px minmax(0,1fr);min-height:100vh}
+aside{border-right:1px solid var(--line);padding:22px 16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;margin:0 8px 26px}
+.brand svg{width:26px;height:26px}
+aside a{display:block;padding:9px 12px;border-radius:8px;color:var(--muted);text-decoration:none}
+aside a.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:inset 0 0 0 1px var(--line)}
+aside a b{float:right;color:var(--accent-2);font-weight:600}
+main{padding:26px clamp(16px,3cqi,36px) 48px}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:24px}
+h1{margin:0;font-size:clamp(26px,3.6cqi,36px);line-height:1.15;font-weight:700;letter-spacing:-.02em;color:var(--ink);padding-bottom:.08em}
+:scope[data-gradients] h1{background:linear-gradient(90deg,var(--accent),var(--accent-2));background-clip:text;-webkit-background-clip:text;color:transparent}
+.head .bt{margin-left:auto}
+.bt{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-weight:600}
+.bt.q{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--muted)}
+:scope[data-gradients] .bt:not(.q){background:linear-gradient(90deg,var(--accent),color-mix(in oklab,var(--accent),var(--accent-2) 30%))}
+:scope[data-glow] .bt:not(.q){box-shadow:0 0 26px color-mix(in srgb,var(--accent) 65%,transparent)}
+:scope[data-glow] .panel{box-shadow:0 0 38px color-mix(in srgb,var(--accent) 20%,transparent)}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:18px}
+.kpi div{padding:16px 20px;border-left:1px solid var(--line)}.kpi div:first-child{border:0}
+.kpi span{color:var(--muted);font-size:14px}.kpi b{display:block;font-size:26px;line-height:1.25;font-weight:700;font-variant-numeric:tabular-nums}
+.kpi i{font-style:normal;font-size:14px;font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+h2{margin:0 0 2px;font-size:17px;font-weight:700}.panel>p{margin:0 0 18px;color:var(--muted);font-size:14px}
+.bars{display:flex;align-items:end;gap:6px;height:190px;border-bottom:1px solid var(--line)}
+.bars i{flex:1;background:var(--accent);border-radius:3px 3px 0 0}.bars i.x{background:var(--accent-2)}
+.axis{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-top:8px}
+ul{list-style:none;margin:0;padding:0}li{display:flex;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+li small{margin-left:auto;color:var(--muted);font-size:13px}li s{text-decoration:none;font-weight:600;font-size:14px}
+li s::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:8px}
+.note{margin-top:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;color:var(--muted)}
+.note a{color:var(--accent);text-underline-offset:3px}.note .bt{margin-left:auto}
+@container (max-width:760px){.shell{grid-template-columns:minmax(0,1fr);min-height:0}aside{display:flex;align-items:center;padding:14px 16px;border-right:0;border-bottom:1px solid var(--line)}aside a{display:none}.brand{margin:0}.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi div:nth-child(3){border-left:0}.kpi div:nth-child(n+3){border-top:1px solid var(--line)}.two{grid-template-columns:minmax(0,1fr)}}
+}
+</style>
+<div class="shell">
+  <aside>
+    <div class="brand"><svg viewBox="0 0 26 26" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 14h5l4-10 5 18 3-8h5"/></svg>Pulse</div>
+    <a class="on">Overview</a><a>Services</a><a>Incidents <b>2</b></a><a>Alerts</a><a>Team</a><a>Billing</a>
+  </aside>
+  <main>
+    <div class="head"><h1>All systems, last 24 hours</h1><span class="bt">New monitor</span></div>
+    <div class="kpi">
+      <div><span>Uptime</span><b>99.94%</b><i style="color:var(--success)">On target</i></div>
+      <div><span>Response</span><b>212 ms</b><i style="color:var(--success)">18 ms faster</i></div>
+      <div><span>Error rate</span><b>0.41%</b><i style="color:var(--warning)">Above usual</i></div>
+      <div><span>Open incidents</span><b>2</b><i style="color:var(--danger)">1 critical</i></div>
+    </div>
+    <div class="two">
+      <div class="panel"><h2>Requests per hour</h2><p>Peak at 14:00, during the product launch</p>
+        <div class="bars"><i style="height:22%"></i><i style="height:18%"></i><i style="height:15%"></i><i style="height:14%"></i><i style="height:19%"></i><i style="height:31%"></i><i style="height:44%"></i><i style="height:58%"></i><i style="height:63%"></i><i style="height:71%"></i><i class="x" style="height:96%"></i><i style="height:80%"></i><i style="height:69%"></i><i style="height:61%"></i><i style="height:47%"></i><i style="height:35%"></i></div>
+        <div class="axis"><span>04:00</span><span>10:00</span><span>14:00</span><span>19:00</span></div>
+      </div>
+      <div class="panel"><h2>Services</h2><p>Checked every 30 seconds</p>
+        <ul><li>Checkout<small>184 ms</small><s style="color:var(--success)">Up</s></li><li>Search<small>391 ms</small><s style="color:var(--warning)">Slow</s></li><li>Image uploads<small>timeout</small><s style="color:var(--danger)">Down</s></li><li>Login<small>97 ms</small><s style="color:var(--success)">Up</s></li><li>Email<small>140 ms</small><s style="color:var(--success)">Up</s></li></ul>
+      </div>
+    </div>
+    <div class="note"><span>Image uploads have been down for 6 minutes. <a>Read the incident log</a></span><span class="bt q">Notify the team</span></div>
+  </main>
+</div>

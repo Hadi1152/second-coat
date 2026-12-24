@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مراجعة ألوان Second Coat</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Controls are pure gray on purpose: any tint here would bias how the eye judges the page. */
+:root{color-scheme:light dark;--g0:light-dark(#ededed,#141414);--g1:light-dark(#fff,#222);--g2:light-dark(#c4c4c4,#484848);--gt:light-dark(#161616,#f0f0f0);--gm:light-dark(#565656,#ababab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.light{color-scheme:light}.dark{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--g0);color:var(--gt);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gt);outline-offset:2px}
+.gb{min-height:44px;padding:0 16px;border:1px solid var(--g2);border-radius:6px;background:var(--g1);font-weight:500;white-space:nowrap}
+.gb:hover{border-color:var(--gt)}
+.gb[aria-pressed=true],.gb.on{background:var(--gt);color:var(--g1);border-color:var(--gt)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+/* The sample site. It uses role colors only, so every palette is judged on equal terms. */
+.site{background:var(--ground);color:var(--ink);font:400 16px/1.75 Alexandria,"IBM Plex Sans Arabic",Tahoma,sans-serif;container-type:inline-size}
+.site a{color:var(--accent);text-underline-offset:4px}
+.in{max-width:1080px;margin:auto;padding-inline:clamp(16px,4cqi,40px)}
+.top{display:flex;align-items:center;gap:28px;padding-block:18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.logo svg{width:28px;height:28px}
+.top nav{display:flex;gap:24px;margin-inline-start:auto;font-size:15px}
+.top nav a{color:var(--muted);text-decoration:none}.top nav a:first-child{color:var(--ink);font-weight:500}
+.bt{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:8px;font:500 15px/1 Alexandria,Tahoma,sans-serif;border:1px solid transparent}
+.b1{background:var(--accent);color:var(--accentInk)}
+.b2{background:transparent;border-color:var(--muted);color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-block:36px 52px}
+.hero h1{margin:0 0 16px;font-weight:700;font-size:clamp(32px,5cqi,50px);line-height:1.3;text-wrap:balance}
+.hero p{margin:0 0 28px;color:var(--muted);font-size:17px;max-width:44ch}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{width:100%;max-width:380px;margin-inline:auto;display:block}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card h2{margin:0 0 4px;font-size:19px;font-weight:700}
+.card>p{margin:0 0 16px;color:var(--muted);font-size:14px}
+.site table{width:100%;border-collapse:collapse;font-size:15px}
+.site th{text-align:start;font-weight:400;color:var(--muted);font-size:14px;padding:6px 0}
+.site td{border-top:1px solid var(--line);padding:12px 0}
+.site td:nth-child(2){color:var(--muted)}
+.st{display:inline-flex;align-items:center;gap:8px;font-weight:500;white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
+.fld{display:block;font-size:14px;color:var(--ink);margin-bottom:14px}
+.fld span{display:flex;align-items:center;min-height:46px;margin-top:6px;padding:0 14px;border:1px solid var(--muted);border-radius:8px;background:var(--ground);color:var(--muted);font-size:15px}
+.fld .foc{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);color:var(--ink)}
+.card .bt{width:100%;justify-content:center}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding-block:44px 60px}
+.svc h3{margin:0;font-size:17px;font-weight:700}
+.svc p{margin:4px 0 10px;color:var(--muted);font-size:15px}
+.svc b{font-weight:700;font-size:20px}
+.svc i{font-style:normal;font-size:14px;font-weight:500;color:var(--accent2);margin-inline-start:10px}
+.svc div{border-top:2px solid var(--ink);padding-top:16px}
+@container (max-width:720px){
+ .top nav{display:none}.top .bt{margin-inline-start:auto}
+ .hero,.cols,.svc{grid-template-columns:minmax(0,1fr)}.hero{padding-block:16px 36px;gap:24px}.hero svg{max-width:230px;order:-1}
+}
+</style>
+<style>
+.app{height:100%;display:flex;flex-direction:column}
+.say{margin:0;padding:10px 16px;background:var(--g1);border-bottom:1px solid var(--g2);font-size:15px;text-align:center}
+#stage{flex:1;overflow:auto;overscroll-behavior:contain}
+.bar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 10px;padding:10px 16px;background:var(--g0);color:var(--gt);border-top:1px solid var(--g2)}
+.bar output{min-width:74px;text-align:center;font-variant-numeric:tabular-nums;font-weight:500}
+.sp{width:14px}
+@media(max-width:640px){.sp{display:none}.bar{padding:8px;gap:8px}.gb{padding:0 12px}.bar .keep,.bar .drop{flex:1 1 40%;order:-1}.say{font-size:14px}}
+</style>
+
+<main class="app" id="one">
+  <p class="say">24 مجموعة ألوان على نفس الموقع التجريبي. خلّي اللي بتحبها واحذف اللي ما بتعجبك.</p>
+  <div id="stage" tabindex="0" aria-label="الموقع التجريبي"></div>
+  <div class="bar" id="bar">
+    <button class="gb" id="prev">السابق</button>
+    <output id="count" dir="ltr"></output>
+    <button class="gb" id="next">التالي</button>
+    <span class="sp"></span>
+    <button class="gb keep" id="keep" aria-pressed="false">خلّيها</button>
+    <button class="gb drop" id="drop" aria-pressed="false">احذفها</button>
+    <span class="sp"></span>
+    <button class="gb" id="all">شوف الكل</button>
+  </div>
+</main>
+
+<style>
+.many{max-width:1240px;margin:auto;padding:28px 16px 48px}
+.many>h1{margin:0;font-size:32px;line-height:1.2;font-weight:600}
+.many>h2{font-size:18px;font-weight:600;margin:32px 0 12px}
+.many>p{margin:8px 0 0;color:var(--gm);max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px 16px}
+.cell .pic{display:block;width:100%;padding:0;border:1px solid var(--g2);border-radius:6px;overflow:hidden;aspect-ratio:1080/860;position:relative;background:none;text-align:start}
+.cell .pic:hover{border-color:var(--gt)}
+.pic .site{position:absolute;top:0;right:0;width:1080px;transform-origin:top right;pointer-events:none}
+.cell>div{display:flex;align-items:center;gap:6px;margin-top:8px}
+.cell>div>span{margin-inline-end:auto;font-weight:500}
+.cell .gb{padding:0 12px;font-size:14px}
+.cell.out .pic{opacity:.28}
+.send{margin-top:36px;padding-top:24px;border-top:1px solid var(--g2)}
+.send label{display:block;font-weight:500;margin-bottom:6px}
+textarea{width:100%;font:inherit;color:inherit;background:var(--g1);border:1px solid var(--gm);border-radius:6px;padding:12px;resize:vertical}
+.send .row{margin-top:12px;align-items:center}
+</style>
+<section class="many" id="many" hidden>
+  <h1>كل المجموعات</h1>
+  <p>اكبس على أي صورة لتشوفها كبيرة. لما تخلّص، انسخ النتيجة من تحت وابعتها بالمحادثة.</p>
+  <h2>فاتحة</h2><div class="grid" id="g-light"></div>
+  <h2>داكنة</h2><div class="grid" id="g-dark"></div>
+  <div class="send">
+    <label for="note">ملاحظاتك (إذا في)</label>
+    <textarea id="note" rows="2" placeholder="مثلاً: الداكنة حلوة بس بدي أزرق أهدى"></textarea>
+    <div class="row"><button class="gb on" id="copy">انسخ النتيجة</button><button class="gb" id="back">رجوع</button><span id="said" role="status"></span></div>
+    <textarea id="result" rows="4" readonly hidden aria-label="النتيجة"></textarea>
+  </div>
+</section>
+
+<template id="site">
+  <div class="in">
+    <div class="top">
+      <div class="logo"><svg viewBox="0 0 28 28" fill="none" stroke="var(--accent)" stroke-width="3" aria-hidden="true"><circle cx="14" cy="14" r="11"/><path d="M14 3v22M4.5 8.5l19 11M23.5 8.5l-19 11" stroke-width="1.6"/></svg>دولاب</div>
+      <nav><a>الرئيسية</a><a>الصيانة</a><a>الأسعار</a><a>تواصل</a></nav>
+      <span class="bt b2">دخول</span>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>دراجتك جاهزة قبل نهاية الأسبوع</h1>
+        <p>احجز موعد الصيانة، وتابع حالة دراجتك خطوة بخطوة. إذا تأخرنا، <a>الفحص القادم مجاني</a>.</p>
+        <div class="row"><span class="bt b1">احجز موعد</span><span class="bt b2">شوف الأسعار</span></div>
+      </div>
+      <svg viewBox="0 0 380 300" aria-hidden="true" fill="none">
+        <circle cx="190" cy="150" r="132" fill="var(--surface)" stroke="var(--ink)" stroke-width="16"/>
+        <circle cx="190" cy="150" r="116" stroke="var(--accent)" stroke-width="9"/>
+        <g stroke="var(--muted)" stroke-width="2" data-spokes></g>
+        <circle cx="190" cy="150" r="30" fill="var(--accent)"/>
+        <circle cx="190" cy="150" r="11" fill="var(--ground)"/>
+        <rect x="176" y="46" width="28" height="13" rx="4" fill="var(--accent2)"/>
+        <rect x="176" y="241" width="28" height="13" rx="4" fill="var(--accent2)"/>
+        <path d="M20 292h340" stroke="var(--line)" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="cols">
+      <div class="card">
+        <h2>طلباتك</h2><p>آخر تحديث قبل 10 دقايق</p>
+        <table><thead><tr><th>الدراجة</th><th>الموعد</th><th>الحالة</th></tr></thead><tbody>
+          <tr><td>جبلية 27 إنش</td><td>الأحد</td><td><span class="st" style="color:var(--success)">جاهزة</span></td></tr>
+          <tr><td>دراجة المدينة</td><td>الثلاثاء</td><td><span class="st" style="color:var(--warning)">قيد الصيانة</span></td></tr>
+          <tr><td>كهربائية</td><td>الخميس</td><td><span class="st" style="color:var(--danger)">متأخرة</span></td></tr>
+          <tr><td>دراجة الأولاد</td><td>السبت</td><td><span class="st" style="color:var(--accent)">محجوزة</span></td></tr>
+        </tbody></table>
+      </div>
+      <div class="card">
+        <h2>حجز سريع</h2><p>بيأخد أقل من دقيقة</p>
+        <div class="fld">الاسم<span class="foc">سامر</span></div>
+        <div class="fld">نوع الدراجة<span>اختر النوع</span></div>
+        <span class="bt b1">أكّد الحجز</span>
+      </div>
+    </div>
+    <div class="svc">
+      <div><h3>فحص كامل</h3><p>فرامل وغيارات وهواء، مع تقرير.</p><b>15$</b><i>الأكثر طلباً</i></div>
+      <div><h3>تبديل سلسلة</h3><p>قطعة أصلية وتركيب بنفس اليوم.</p><b>28$</b></div>
+      <div><h3>تنظيف عميق</h3><p>فك وغسيل وتشحيم لكل الأجزاء.</p><b>20$</b><i>وفّر 5$ مع الفحص</i></div>
+    </div>
+  </div>
+</template>
+
+<script>
+{
+const SETS = [
+/*SETS*/
+];
+const $ = id => document.getElementById(id);
+const KEY = 'secondcoat-starting-points';
+let votes = {}, at = 0;
+try { votes = JSON.parse(localStorage.getItem(KEY)) || {} } catch {}
+const store = () => { try { localStorage.setItem(KEY, JSON.stringify(votes)) } catch {} };
+
+const spokes = Array.from({ length: 20 }, (_, i) => {
+  const a = i * Math.PI / 10, b = a + (i % 2 ? .5 : -.5);
+  return `<path d="M${190 + 28 * Math.cos(b)} ${150 + 28 * Math.sin(b)}L${190 + 111 * Math.cos(a)} ${150 + 111 * Math.sin(a)}"/>`;
+}).join('');
+function paint(el, set) { for (const k in set.c) el.style.setProperty('--' + k, set.c[k]) }
+function makeSite() {
+  const el = document.createElement('div');
+  el.className = 'site';
+  el.append($('site').content.cloneNode(true));
+  el.querySelector('[data-spokes]').innerHTML = spokes;
+  return el;
+}
+const label = s => (s.mode === 'light' ? 'فاتحة ' : 'داكنة ') + s.id.slice(1);
+
+const site = makeSite();
+$('stage').append(site);
+site.style.minHeight = '100%';
+function show(i) {
+  at = (i + SETS.length) % SETS.length;
+  const s = SETS[at];
+  paint(site, s);
+  $('one').className = 'app ' + s.mode;
+  $('count').textContent = `${at + 1} / ${SETS.length}`;
+  $('keep').setAttribute('aria-pressed', votes[s.id] === 'keep');
+  $('drop').setAttribute('aria-pressed', votes[s.id] === 'drop');
+}
+function vote(v) {
+  votes[SETS[at].id] = v; store();
+  const nextOpen = SETS.findIndex((s, i) => i > at && !votes[s.id]);
+  const any = SETS.findIndex(s => !votes[s.id]);
+  if (any < 0) { show(at); overview(true) } else show(nextOpen < 0 ? any : nextOpen);
+}
+
+let built = false;
+function overview(on) {
+  $('one').hidden = on; $('many').hidden = !on;
+  if (!on) return;
+  if (!built) {
+    built = true;
+    for (const [i, s] of SETS.entries()) {
+      const cell = document.createElement('div');
+      cell.className = 'cell'; cell.dataset.id = s.id;
+      const pic = document.createElement('button');
+      pic.className = 'pic'; pic.setAttribute('aria-label', 'كبّر ' + label(s));
+      const mini = makeSite(); mini.inert = true; paint(mini, s); pic.append(mini);
+      pic.onclick = () => { overview(false); show(i) };
+      const row = document.createElement('div');
+      const name = document.createElement('span'); name.textContent = label(s); row.append(name);
+      for (const [v, t] of [['keep', 'خلّيها'], ['drop', 'احذفها']]) {
+        const b = document.createElement('button');
+        b.className = 'gb'; b.dataset.v = v; b.textContent = t;
+        b.onclick = () => { if (votes[s.id] === v) delete votes[s.id]; else votes[s.id] = v; store(); marks() };
+        row.append(b);
+      }
+      cell.append(pic, row);
+      $('g-' + s.mode).append(cell);
+    }
+    const fit = new ResizeObserver(es => { for (const e of es) e.target.firstChild.style.transform = `scale(${e.target.clientWidth / 1080})` });
+    document.querySelectorAll('.pic').forEach(p => fit.observe(p));
+  }
+  marks(); scrollTo(0, 0);
+}
+function marks() {
+  document.querySelectorAll('.cell').forEach(c => {
+    const v = votes[c.dataset.id];
+    c.classList.toggle('out', v === 'drop');
+    c.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+  });
+}
+function resultText() {
+  const of = v => SETS.filter(s => votes[s.id] === v).map(s => s.id).join(', ') || 'ولا وحدة';
+  const open = SETS.filter(s => !votes[s.id]).map(s => s.id).join(', ');
+  const note = $('note').value.trim();
+  return ['نتيجة مراجعة الألوان (Second Coat)', 'خلّي: ' + of('keep'), 'احذف: ' + of('drop'),
+    open && 'ما قررت: ' + open, note && 'ملاحظات: ' + note].filter(Boolean).join('\n');
+}
+$('prev').onclick = () => show(at - 1);
+$('next').onclick = () => show(at + 1);
+$('keep').onclick = () => vote('keep');
+$('drop').onclick = () => vote('drop');
+$('all').onclick = () => overview(true);
+$('back').onclick = () => { overview(false); show(at) };
+$('copy').onclick = async () => {
+  const text = resultText();
+  try { await navigator.clipboard.writeText(text); $('said').textContent = 'انتسخت. الصقها بالمحادثة.' }
+  catch { $('result').hidden = false; $('result').value = text; $('result').select(); $('said').textContent = 'انسخ النص من تحت.' }
+};
+addEventListener('keydown', e => {
+  if ($('one').hidden || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === 'ArrowLeft') show(at + 1);
+  else if (e.key === 'ArrowRight') show(at - 1);
+  else if (e.key === 'Delete' || e.key === 'Backspace') vote('drop');
+  else return;
+  e.preventDefault();
+});
+const first = SETS.findIndex(s => !votes[s.id]);
+show(first < 0 ? 0 : first);
+if (first < 0) overview(true);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+# Push a tag like v0.3.0 and the files people download are built, tested and put on the Releases page.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm test
+      - run: gh release create "$GITHUB_REF_NAME" --title "Second Coat $GITHUB_REF_NAME" --generate-notes dist/secondcoat-windows.zip dist/secondcoat-vscode.vsix dist/secondcoat.tgz
+        env:
+          GH_TOKEN: ${{ github.token }}

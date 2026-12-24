@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Hard to read</title>
+<style>
+  :root { --ink: #1f2430; --faint: #b3b8c4; --accent: #6d5dfc; }
+  body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: var(--ink); background: #ffffff; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px; display: grid; gap: 24px; }
+  .faint { color: var(--faint); margin: 0; }
+  .dark { background: #171a21; padding: 24px; }
+  .dark .faint { color: var(--faint); }
+  .on-accent { background: #8f84ff; color: #ffffff; padding: 12px 20px; border: 0; justify-self: start; font: inherit; }
+  .thin { color: rgb(31 36 48 / .35); margin: 0; }
+  .photo { position: relative; height: 180px; }
+  .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .photo p { position: relative; color: #ffffff; margin: 0; padding: 70px 24px; text-align: center; }
+  .veil { position: relative; height: 120px; }
+  .veil::before { content: ""; position: absolute; inset: 0; background: #14161c; }
+  .veil p { position: relative; color: #ffffff; margin: 0; padding: 40px 24px; }
+  .big { font-size: 40px; color: #8a8f9c; margin: 0; }
+  .fade { background: linear-gradient(90deg, #ffe9d6, #ffd0a8); padding: 20px; color: #e0a46c; }
+</style>
+</head>
+<body><main>
+  <h1>Reports</h1>
+  <p class="faint" id="f1">Updated a moment ago</p>
+  <p class="faint" id="f2">Only you can see this</p>
+  <div class="dark"><p class="faint" id="f3">Fine on a dark card</p></div>
+  <button class="on-accent">Export</button>
+  <p class="thin">Half transparent words</p>
+  <div class="photo"><img alt="" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect width='8' height='8' fill='%23223'/%3E%3C/svg%3E"><p id="on-photo">White on a photo</p></div>
+  <div class="veil"><p id="on-veil">White on a painted veil</p></div>
+  <p class="big">Large and gray is fine</p>
+  <div class="fade">Pale on a gradient</div>
+  <button disabled style="color:#ccc;background:#eee">Not available</button>
+</main></body>
+</html>

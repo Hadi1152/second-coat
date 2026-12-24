@@ -1,0 +1,48 @@
+{
+  "name": "secondcoat",
+  "displayName": "Second Coat: website colors",
+  "description": "AI did the first coat, the second one is yours. One button opens your site with a color panel on it.",
+  "version": "0.3.0",
+  "private": true,
+  "publisher": "secondcoat",
+  "license": "MIT",
+  "homepage": "https://github.com/Hadi1152/second-coat#readme",
+  "repository": { "type": "git", "url": "https://github.com/Hadi1152/second-coat.git" },
+  "bugs": { "url": "https://github.com/Hadi1152/second-coat/issues" },
+  "type": "commonjs",
+  "icon": "media/icon.png",
+  "main": "./dist/extension.js",
+  "engines": { "vscode": "^1.95.0" },
+  "categories": ["Visualization", "Other"],
+  "keywords": ["colors", "palette", "css", "contrast", "design"],
+  "extensionKind": ["workspace"],
+  "activationEvents": ["onStartupFinished"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": false, "description": "Second Coat runs the dev script of your project." },
+    "virtualWorkspaces": false
+  },
+  "contributes": {
+    "commands": [
+      { "command": "secondcoat.open", "title": "Open my site with the color panel", "category": "Second Coat", "icon": "$(paintcan)" },
+      { "command": "secondcoat.stop", "title": "Stop", "category": "Second Coat" }
+    ],
+    "menus": {
+      "commandPalette": [{ "command": "secondcoat.stop", "when": "secondcoat.running" }],
+      "explorer/context": [{ "command": "secondcoat.open", "when": "explorerResourceIsFolder", "group": "navigation@90" }]
+    },
+    "configuration": {
+      "title": "Second Coat",
+      "properties": {
+        "secondcoat.address": {
+          "type": "string", "default": "", "scope": "resource",
+          "description": "Address of your running site, for example http://localhost:3000. Leave empty to have it found or started."
+        },
+        "secondcoat.language": {
+          "type": "string", "enum": ["auto", "en", "ar"], "default": "auto",
+          "description": "Language of the messages in the editor."
+        }
+      }
+    }
+  },
+  "devDependencies": { "@types/vscode": "~1.95.0" }
+}

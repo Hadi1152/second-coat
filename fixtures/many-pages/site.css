@@ -1,0 +1,6 @@
+:root { --brand: #5b3df5; --paper: #ffffff; --ink: #1c1b22; }
+body { margin: 0; font: 17px/1.6 system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+nav { display: flex; gap: 20px; padding: 18px 32px; border-bottom: 1px solid #e3e1ec; }
+nav a { color: #4a4658; }
+main { padding: 32px; }
+.btn { display: inline-block; padding: 12px 20px; border-radius: 8px; background: var(--brand); color: #ffffff; text-decoration: none; }

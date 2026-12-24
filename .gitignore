@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.secondcoat/
+packages/cli/dist/
+*.log
+.DS_Store
+packages/vscode/dist/

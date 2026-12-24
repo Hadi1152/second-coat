@@ -1,0 +1,29 @@
+{
+  "name": "secondcoat-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "pnpm typecheck && vitest run",
+    "test:browser": "playwright test",
+    "simulate": "node scripts/simulate.mjs",
+    "review": "node research/starting-points/build.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/culori": "^4.0.1",
+    "@types/node": "^26.6.12",
+    "@vscode/vsce": "^4.1.1",
+    "culori": "^4.0.2",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

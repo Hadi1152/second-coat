@@ -1,0 +1,41 @@
+<style>
+@scope (.kiln){
+:scope{background:var(--ground);color:var(--ink);font:400 16px/1.6 "Hanken Grotesk",system-ui,sans-serif;container-type:inline-size}
+.in{max-width:1120px;margin:auto;padding-inline:clamp(16px,4cqi,40px)}
+.top{display:flex;align-items:center;gap:26px;padding-block:20px;border-bottom:1px solid var(--line)}
+.top strong{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.top a{color:var(--muted);text-decoration:none}.top a.on{color:var(--ink);font-weight:600}
+.bag{margin-left:auto;font-weight:600}.bag b{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-size:13px;margin-left:8px}
+.head{display:flex;flex-wrap:wrap;align-items:end;gap:14px 40px;padding-block:40px 28px}
+h1{margin:0;font-size:clamp(34px,5.4cqi,56px);line-height:1.04;font-weight:800;letter-spacing:-.03em;max-width:13ch}
+.head p{margin:0;color:var(--muted);max-width:42ch;font-size:17px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:20px}
+.tabs span{padding:8px 16px;border-radius:20px;border:1px solid var(--muted);font-weight:500}.tabs .on{background:var(--ink);border-color:var(--ink);color:var(--ground)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-bottom:36px}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.item svg{display:block;width:100%;background:var(--ground)}
+.item>div{padding:16px 18px 18px}
+.item h2{margin:0;font-size:18px;font-weight:700}.item p{margin:2px 0 14px;color:var(--muted);font-size:15px}
+.buy{display:flex;align-items:center;gap:10px}.buy b{font-size:19px;margin-right:auto}
+.bt{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:21px;background:var(--accent);color:var(--accent-ink);font-weight:600}
+.tag{color:var(--accent-2);font-weight:700;font-size:14px}
+.ship{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:48px}
+.ship h2{margin:0 0 4px;font-size:20px}.ship p{margin:0;color:var(--muted)}.ship a{color:var(--accent);text-underline-offset:3px;font-weight:600}
+.ok{color:var(--success);font-weight:600}.low{color:var(--warning);font-weight:600}
+@container (max-width:760px){.top a{display:none}.head{padding-block:26px 20px}.grid{grid-template-columns:minmax(0,1fr)}.ship{grid-template-columns:minmax(0,1fr)}}
+}
+</style>
+<div class="in">
+  <div class="top"><strong>Kiln</strong><a class="on">Shop</a><a>Glazes</a><a>Studio visits</a><span class="bag">Bag <b>2</b></span></div>
+  <div class="head"><h1>Tableware thrown by hand</h1><p>Small batches, fired twice, safe in the dishwasher. The next kiln opens on Friday.</p></div>
+  <div class="tabs"><span class="on">Everything</span><span>Mugs</span><span>Bowls</span><span>Vases</span></div>
+  <div class="grid">
+    <div class="item"><svg viewBox="0 0 320 210" aria-hidden="true"><ellipse cx="160" cy="176" rx="92" ry="9" fill="var(--line)"/><path d="M210 82h20a26 26 0 0 1 0 58h-24" fill="none" stroke="var(--accent)" stroke-width="14"/><path d="M102 58h112l-7 100a18 18 0 0 1-18 17h-62a18 18 0 0 1-18-17z" fill="var(--accent)"/><path d="M108 140h100l-1.5 18a18 18 0 0 1-18 17h-62a18 18 0 0 1-18-17z" fill="var(--muted)"/><ellipse cx="158" cy="58" rx="56" ry="10" fill="var(--ink)"/></svg>
+      <div><h2>Morning mug</h2><p>Holds 350 ml. <span class="ok">In stock</span></p><div class="buy"><b>$34</b><span class="bt">Add to bag</span></div></div></div>
+    <div class="item"><svg viewBox="0 0 320 210" aria-hidden="true"><ellipse cx="160" cy="176" rx="100" ry="9" fill="var(--line)"/><path d="M58 84h204c-4 52-40 84-76 88v5h-52v-5c-36-4-72-36-76-88z" fill="var(--muted)"/><path d="M58 84h204c-1 14-4 26-9 37H67c-5-11-8-23-9-37z" fill="var(--accent-2)"/><ellipse cx="160" cy="84" rx="102" ry="15" fill="var(--ink)"/></svg>
+      <div><h2>Supper bowl</h2><p>22 cm across. <span class="low">3 left</span></p><div class="buy"><b>$48</b><span class="tag">New glaze</span><span class="bt">Add</span></div></div></div>
+    <div class="item"><svg viewBox="0 0 320 210" aria-hidden="true"><ellipse cx="160" cy="190" rx="70" ry="8" fill="var(--line)"/><path d="M142 24h36c0 34 44 46 44 100 0 40-24 64-62 64s-62-24-62-64c0-54 44-66 44-100z" fill="var(--ink)"/><path d="M99 112h122c2 10 1 20-1 30H100c-2-10-3-20-1-30z" fill="var(--accent)"/><ellipse cx="160" cy="24" rx="18" ry="4" fill="var(--muted)"/></svg>
+      <div><h2>Tall vase</h2><p>31 cm high. <span class="ok">In stock</span></p><div class="buy"><b>$72</b><span class="bt">Add to bag</span></div></div></div>
+  </div>
+  <div class="ship"><div><h2>Broken on the way? We replace it.</h2><p>Send one photo within 14 days. <a>How replacement works</a></p></div><span class="bt">Track an order</span></div>
+</div>
