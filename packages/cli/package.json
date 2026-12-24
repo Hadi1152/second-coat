@@ -2,7 +2,7 @@
   "name": "secondcoat",
   "private": true,
   "version": "0.3.0",
-  "description": "AI did the first coat. The second one is yours: recolor your running site by hand, on the real page.",
+  "description": "Your website, in the colors you had in mind. Recolor your running site by hand, on the real page.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://github.com/Hadi1152/second-coat#readme",

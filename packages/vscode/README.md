@@ -1,6 +1,6 @@
 # Second Coat: website colors
 
-AI did the first coat. The second one is yours.
+Your website, in the colors you had in mind.
 
 Press **Second Coat** in the status bar. Your own site opens in the browser with a gray panel on it:
 

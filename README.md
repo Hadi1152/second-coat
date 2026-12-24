@@ -2,9 +2,9 @@
 
 # Second Coat
 
-AI did the first coat. The second one is yours.
+Your website, in the colors you had in mind.
 
-Second Coat opens your own website with a small panel on it. Move the colors by hand on the real page until they are the ones you had in mind, then save. No AI picks anything, no account, nothing leaves your computer, and your code is not touched.
+Second Coat opens your own website with a small panel on it. Move the colors by hand on the real page until they look right to you, then save. No AI picks anything, no account, nothing leaves your computer, and your code is not touched.
 
 [بالعربية](README.ar.md)
 

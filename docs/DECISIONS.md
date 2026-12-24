@@ -16,7 +16,7 @@
 
 **Decoration questions work like the rounds:** 1 with, 2 without, live on the page.
 
-**The name.** The working name was `1or2`. The owner chose **Second Coat** on 2026-12-24: AI did the first coat, the second one is yours. Work kept under the old name is moved over the first time the new version runs.
+**The name.** The working name was `1or2`. The owner chose **Second Coat** on 2026-12-24. Work kept under the old name is moved over the first time the new version runs.
 
 ## Phase 3: any local site
 

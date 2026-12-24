@@ -1,7 +1,7 @@
 {
   "name": "secondcoat",
   "displayName": "Second Coat: website colors",
-  "description": "AI did the first coat, the second one is yours. One button opens your site with a color panel on it.",
+  "description": "Your website, in the colors you had in mind. One button opens your site with a color panel on it.",
   "version": "0.3.0",
   "private": true,
   "publisher": "secondcoat",
